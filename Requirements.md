@@ -1,0 +1,1 @@
+C++17 and CMake 3.8.2 or newer.
